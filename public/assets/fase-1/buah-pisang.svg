@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi buah pisang" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="banana" x1="56" y1="60" x2="207" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE879"/>
+      <stop offset="1" stop-color="#F4B936"/>
+    </linearGradient>
+  </defs>
+  <path d="M48 54c29-12 48 28 68 64 27 48 69 75 107 57 12-6 22-16 29-29 1 32-19 59-50 71-47 18-102-11-139-55C29 121 28 72 48 54Z" fill="url(#banana)" stroke="#24415A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M48 54 37 42c-4-5-3-12 2-16 5-4 12-3 16 2l12 15-19 11Z" fill="#72513D" stroke="#24415A" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M223 175c10 2 21-1 29-8 2 12-4 23-15 29l-14-12v-9Z" fill="#72513D" stroke="#24415A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M74 67c9 20 21 41 35 59" stroke="#FFF4B8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M129 151c23 25 51 38 76 35" stroke="#E49A32" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+</svg>

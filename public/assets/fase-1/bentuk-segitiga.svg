@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bentuk segitiga" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <rect x="18" y="18" width="220" height="220" rx="38" fill="#FFF9E9"/>
+  <path d="M128 48 222 207H34L128 48Z" fill="#70C6E0" stroke="#24415A" stroke-width="11" stroke-linejoin="round"/>
+  <path d="m128 76 68 115" stroke="#B6EDFA" stroke-width="10" stroke-linecap="round"/>
+</svg>

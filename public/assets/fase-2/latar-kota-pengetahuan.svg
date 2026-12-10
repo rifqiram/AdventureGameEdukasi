@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Latar Kota Pengetahuan untuk Fase 2" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="138" y1="0" x2="831" y2="496" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9EAFF"/>
+      <stop offset="1" stop-color="#F3FCFF"/>
+    </linearGradient>
+    <linearGradient id="road" x1="430" y1="366" x2="471" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D2E0E7"/>
+      <stop offset="1" stop-color="#AFC6D2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="806" cy="91" r="39" fill="#FFD66B"/>
+  <g fill="#FFF" stroke="#24415A" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+    <path d="M91 100c0-13 10-23 23-23 4-17 18-29 36-29 20 0 35 15 36 35 12 2 22 12 22 24 0 14-12 25-25 25h-67c-14 0-25-11-25-25v-7Z"/>
+    <path d="M633 124c0-10 8-18 18-18 3-14 15-24 29-24 16 0 29 12 30 28 10 1 18 9 18 19 0 11-9 20-20 20h-55c-11 0-20-9-20-20v-5Z"/>
+  </g>
+  <path d="M0 304c99-45 194-45 287-5 86-60 201-63 291-11 91-50 198-42 281 5 35-10 69-11 101-3v111H0V304Z" fill="#9FDCA1"/>
+  <path d="M0 372h960v168H0z" fill="#8ACB87"/>
+  <path d="M362 540c28-65 53-126 74-185h95c22 60 49 121 79 185H362Z" fill="url(#road)"/>
+  <path d="M474 379v31m-7 30v28m-9 30v26" stroke="#FFF8D9" stroke-width="8" stroke-linecap="round"/>
+
+  <g stroke="#24415A" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+    <path d="M104 371V215c0-18 15-33 33-33h91c18 0 33 15 33 33v156H104Z" fill="#FFE39A"/>
+    <path d="M91 219h183l-91-66-92 66Z" fill="#F47B56"/>
+    <path d="M137 252h34v42h-34zm59 0h34v42h-34zm-59 66h34v43h-34zm59 0h34v43h-34z" fill="#9EDDF0"/>
+    <path d="M166 347v-31h34v31" fill="#F4B942"/>
+    <path d="M127 371h111" stroke-width="9"/>
+
+    <path d="M350 371V264c0-14 12-26 26-26h82c14 0 26 12 26 26v107H350Z" fill="#FFF3C7"/>
+    <path d="M338 267h159l-80-56-79 56Z" fill="#58B98B"/>
+    <path d="M376 284h25v31h-25zm49 0h25v31h-25z" fill="#93D9EE"/>
+    <path d="M385 342v-26h28v26" fill="#F4B942"/>
+    <path d="M367 349h69" stroke-width="6"/>
+
+    <path d="M620 372V238c0-15 12-27 27-27h93c15 0 27 12 27 27v134H620Z" fill="#E9F5FF"/>
+    <path d="M605 242h177l-88-61-89 61Z" fill="#6BA8C5"/>
+    <path d="M646 263h31v35h-31zm53 0h31v35h-31z" fill="#9EDDF0"/>
+    <path d="M671 371v-44c0-12 10-22 22-22s22 10 22 22v44" fill="#F4B942"/>
+    <path d="M648 319h21m47 0h21" stroke-width="6"/>
+
+    <path d="M808 371V286c0-12 10-22 22-22h53c12 0 22 10 22 22v85h-97Z" fill="#F7C775"/>
+    <path d="M797 290h119l-60-43-59 43Z" fill="#EF8D59"/>
+    <path d="M827 308h20v25h-20zm38 0h20v25h-20z" fill="#9EDDF0"/>
+    <path d="M844 371v-28h22v28" fill="#F8E8B8"/>
+  </g>
+
+  <g stroke="#24415A" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+    <path d="M299 358v-61c0-20 16-36 36-36s36 16 36 36v61" fill="#FFF"/>
+    <path d="M289 359h92v17h-92z" fill="#F47B56"/>
+    <path d="M316 298c8-11 17-12 27-3m-10-11v20" stroke="#58B98B" stroke-width="5"/>
+    <path d="M282 376h106" stroke="#24415A" stroke-width="8"/>
+  </g>
+
+  <g fill="#58B98B" stroke="#24415A" stroke-width="6">
+    <circle cx="70" cy="380" r="25"/>
+    <circle cx="882" cy="393" r="29"/>
+    <path d="M62 404v24m19-23v23m-30 0h43M870 421v25m22-24v24m-34 0h49" stroke-linecap="round"/>
+  </g>
+  <g fill="#F4B942">
+    <path d="m302 107 5 11 12 2-9 8 2 12-10-6-11 6 3-12-9-8 12-2 5-11Z"/>
+    <path d="m558 157 4 9 10 2-7 7 2 10-9-5-9 5 2-10-7-7 10-2 4-9Z"/>
+  </g>
+</svg>

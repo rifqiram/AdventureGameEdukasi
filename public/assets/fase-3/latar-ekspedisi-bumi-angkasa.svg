@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Latar Ekspedisi Bumi dan Angkasa untuk Fase 3" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="112" y1="0" x2="837" y2="516" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A9D9F2"/>
+      <stop offset=".58" stop-color="#D7F2FF"/>
+      <stop offset="1" stop-color="#F5FBFF"/>
+    </linearGradient>
+    <linearGradient id="mountain" x1="483" y1="196" x2="756" y2="459" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A9D3E5"/>
+      <stop offset="1" stop-color="#769BB5"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="395" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6CC7D5"/>
+      <stop offset="1" stop-color="#42A6C5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="773" cy="101" r="53" fill="#F5C96B" stroke="#24415A" stroke-width="7"/>
+  <path d="M727 94c30-16 64-16 94 0M737 119c24-11 50-11 73 0" stroke="#E5A95C" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#FFF" stroke="#24415A" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+    <path d="M92 102c0-13 10-23 23-23 4-17 18-29 36-29 20 0 35 15 36 35 12 2 22 12 22 24 0 14-12 25-25 25h-67c-14 0-25-11-25-25v-7Z"/>
+    <path d="M572 143c0-10 8-18 18-18 3-14 15-24 29-24 16 0 29 12 30 28 10 1 18 9 18 19 0 11-9 20-20 20h-55c-11 0-20-9-20-20v-5Z"/>
+  </g>
+
+  <path d="M0 329c104-83 198-93 296-37 101-91 206-107 316-42 103-57 229-35 348 22v148H0V329Z" fill="#8ED39C"/>
+  <path d="m378 361 156-183 156 183H378Z" fill="url(#mountain)" stroke="#24415A" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m476 246 58-68 58 68-35-12-23 21-23-21-35 12Z" fill="#F7FEFF" stroke="#24415A" stroke-width="7" stroke-linejoin="round"/>
+  <path d="m578 361 102-136 103 136H578Z" fill="#91B9CB" stroke="#24415A" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m640 277 40-52 39 52-24-8-15 15-16-15-24 8Z" fill="#F7FEFF" stroke="#24415A" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M0 389c108-31 201-18 285 17 102-39 191-24 278 9 102-42 216-28 397 11v114H0V389Z" fill="#75C58B"/>
+  <path d="M0 451c105-19 178-12 273 18 85-25 160-18 240 14 96-28 212-18 447 18v39H0v-89Z" fill="url(#water)"/>
+  <path d="M74 479c69-14 127-12 190 5m424 15c68-14 132-12 197 4m-715 15c42-8 78-7 117 3" stroke="#B5F1E8" stroke-width="8" stroke-linecap="round"/>
+
+  <g stroke="#24415A" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+    <path d="M742 381v-61c0-18 15-33 33-33h63c18 0 33 15 33 33v61H742Z" fill="#FFF3C7"/>
+    <path d="M730 322h153l-76-54-77 54Z" fill="#F47B56"/>
+    <path d="M770 337h21v24h-21zm42 0h21v24h-21z" fill="#9EDDF0"/>
+    <path d="M794 381v-29c0-11 9-20 20-20s20 9 20 20v29" fill="#F4B942"/>
+    <path d="M737 382h137" stroke-width="9"/>
+  </g>
+
+  <g stroke="#24415A" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+    <path d="M128 424c-2-45 22-76 57-78 37-2 60 29 59 78h-116Z" fill="#8C5D49"/>
+    <path d="M149 368c-34-9-38-42-14-59 11-33 51-36 70-12 32 0 45 37 21 59-19 18-53 20-77 12Z" fill="#58B878"/>
+    <path d="M169 385c-8-17-4-28 13-34 15 7 18 21 9 36" fill="#EF665B"/>
+    <path d="M159 424v28m42-28v28m-62 1h83" stroke-width="8"/>
+  </g>
+
+  <g stroke="#24415A" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+    <path d="M372 405c0-28 22-50 50-50s50 22 50 50" fill="#F4C861"/>
+    <path d="M360 407h124v17H360z" fill="#E5AA54"/>
+    <path d="M402 359c-4-13 2-22 15-27 12 4 16 14 12 26m-42-5c-6-11-2-19 9-24 10 3 14 12 11 22" fill="#58B98B"/>
+    <path d="M390 436c7-17 22-26 41-26 19 0 34 9 41 26" fill="#FFF"/>
+    <path d="M379 436h106" stroke-width="8"/>
+  </g>
+
+  <g fill="#FFF6C8" stroke="#24415A" stroke-width="5">
+    <circle cx="264" cy="115" r="7"/>
+    <circle cx="414" cy="91" r="6"/>
+    <circle cx="533" cy="66" r="7"/>
+    <circle cx="887" cy="195" r="6"/>
+  </g>
+  <path d="M303 151c32-22 68-22 100 0m-50-8v39" stroke="#F4B942" stroke-width="6" stroke-linecap="round"/>
+  <path d="M312 182c12-16 26-17 39-5-3 17-16 26-35 21 11 0 19-7 23-16-10 5-18 4-27 0Z" fill="#58B98B"/>
+</svg>

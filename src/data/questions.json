@@ -1,0 +1,1044 @@
+{
+  "missions": [
+    {
+      "id": "fase-1-bahasa-inggris",
+      "phase": 1,
+      "subject": "Bahasa Inggris",
+      "title": "Bahasa Inggris",
+      "questions": [
+        {
+          "id": "fase-1-bahasa-inggris-01",
+          "prompt": "What fruit is this?",
+          "options": [
+            "Apple",
+            "Banana",
+            "Orange"
+          ],
+          "image": "/assets/fase-1/buah-pisang.svg",
+          "imageAlt": "Buah pisang",
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-1-bahasa-inggris-02",
+          "prompt": "What number comes after three?",
+          "options": [
+            "Two",
+            "Five",
+            "Four"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-1-bahasa-inggris-03",
+          "prompt": "What color is this?",
+          "options": [
+            "Red",
+            "Blue",
+            "Green"
+          ],
+          "image": "/assets/fase-1/warna-merah.svg",
+          "imageAlt": "Bidang warna merah",
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-1-bahasa-inggris-04",
+          "prompt": "What shape is this?",
+          "options": [
+            "Circle",
+            "Triangle",
+            "Square"
+          ],
+          "image": "/assets/fase-1/bentuk-segitiga.svg",
+          "imageAlt": "Bentuk segitiga",
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-1-bahasa-inggris-05",
+          "prompt": "What is the English word for \"Apel\"?",
+          "options": [
+            "Mango",
+            "Grape",
+            "Apple"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-1-bahasa-inggris-06",
+          "prompt": "How do you write the number 8 in English?",
+          "options": [
+            "Eight",
+            "Six",
+            "Seven"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-1-bahasa-inggris-07",
+          "prompt": "What color is the grass?",
+          "options": [
+            "Pink",
+            "Green",
+            "Black"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-1-bahasa-inggris-08",
+          "prompt": "What shape is this?",
+          "options": [
+            "Square",
+            "Triangle",
+            "Circle"
+          ],
+          "image": "/assets/fase-1/bentuk-lingkaran.svg",
+          "imageAlt": "Bentuk lingkaran",
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-1-bahasa-inggris-09",
+          "prompt": "Which fruit is usually orange in color?",
+          "options": [
+            "Orange",
+            "Banana",
+            "Watermelon"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-1-bahasa-inggris-10",
+          "prompt": "What number is between 6 and 8?",
+          "options": [
+            "Five",
+            "Seven",
+            "Nine"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "fase-1-matematika",
+      "phase": 1,
+      "subject": "Matematika",
+      "title": "Matematika",
+      "questions": [
+        {
+          "id": "fase-1-matematika-01",
+          "prompt": "Hasil dari 3 + 4 adalah ....",
+          "options": [
+            "6",
+            "7",
+            "8"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-1-matematika-02",
+          "prompt": "Hasil dari 8 − 3 adalah ....",
+          "options": [
+            "4",
+            "5",
+            "6"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-1-matematika-03",
+          "prompt": "Ibu mempunyai 5 apel. Ayah memberikan 2 apel lagi. Jumlah apel sekarang adalah…",
+          "options": [
+            "6",
+            "7",
+            "8"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-1-matematika-04",
+          "prompt": "Hasil dari 9 − 4 adalah ....",
+          "options": [
+            "3",
+            "4",
+            "5"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-1-matematika-05",
+          "prompt": "Bangun datar yang memiliki tiga sisi disebut ....",
+          "options": [
+            "Persegi",
+            "Segitiga",
+            "Lingkaran"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-1-matematika-06",
+          "prompt": "Bangun datar yang bentuknya seperti roda adalah ....",
+          "options": [
+            "Lingkaran",
+            "Persegi",
+            "Segitiga"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-1-matematika-07",
+          "prompt": "Bangun persegi memiliki ... sisi.",
+          "options": [
+            "3",
+            "4",
+            "5"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-1-matematika-08",
+          "prompt": "Bilangan yang lebih besar dari 6 adalah ....",
+          "options": [
+            "4",
+            "5",
+            "8"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-1-matematika-09",
+          "prompt": "Manakah bilangan yang lebih kecil?",
+          "options": [
+            "9",
+            "5",
+            "7"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-1-matematika-10",
+          "prompt": "Panjang pensil lebih ... daripada panjang penggaris.",
+          "options": [
+            "Pendek",
+            "Panjang",
+            "Besar"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "fase-1-ipas",
+      "phase": 1,
+      "subject": "IPAS",
+      "title": "IPAS",
+      "questions": [
+        {
+          "id": "fase-1-ipas-01",
+          "prompt": "Hewan yang menghasilkan susu adalah ....",
+          "options": [
+            "Sapi",
+            "Ayam",
+            "Ikan"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-1-ipas-02",
+          "prompt": "Hewan yang hidup di air adalah ....",
+          "options": [
+            "Kucing",
+            "Ikan",
+            "Kambing"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-1-ipas-03",
+          "prompt": "Bagian tumbuhan yang menyerap air dari tanah adalah ....",
+          "options": [
+            "Daun",
+            "Bunga",
+            "Akar"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-1-ipas-04",
+          "prompt": "Bagian tumbuhan yang biasanya berwarna hijau adalah ....",
+          "options": [
+            "Daun",
+            "Akar",
+            "Biji"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-1-ipas-05",
+          "prompt": "Tumbuhan membutuhkan ... untuk tumbuh.",
+          "options": [
+            "Batu",
+            "Air",
+            "Plastik"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-1-ipas-06",
+          "prompt": "Contoh lingkungan yang bersih adalah ....",
+          "options": [
+            "Banyak sampah",
+            "Selokan tersumbat",
+            "Halaman bebas sampah"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-1-ipas-07",
+          "prompt": "Sampah sebaiknya dibuang ke ....",
+          "options": [
+            "Sungai",
+            "Tempat sampah",
+            "Jalan"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-1-ipas-08",
+          "prompt": "Musim yang sering ditandai dengan turunnya hujan adalah ....",
+          "options": [
+            "Musim hujan",
+            "Musim kemarau",
+            "Musim panas"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-1-ipas-09",
+          "prompt": "Saat musim hujan, kita sebaiknya membawa ....",
+          "options": [
+            "Kipas",
+            "Payung",
+            "Kacamata hitam"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-1-ipas-10",
+          "prompt": "Saat musim kemarau, cuaca biasanya ....",
+          "options": [
+            "Sering hujan",
+            "Bersalju",
+            "Panas dan kering"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "fase-2-bahasa-inggris",
+      "phase": 2,
+      "subject": "Bahasa Inggris",
+      "title": "Bahasa Inggris",
+      "questions": [
+        {
+          "id": "fase-2-bahasa-inggris-01",
+          "prompt": "What animal says \"meow\"?",
+          "options": [
+            "Dog",
+            "Cow",
+            "Bird",
+            "Cat"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "fase-2-bahasa-inggris-02",
+          "prompt": "What day comes after Monday?",
+          "options": [
+            "Sunday",
+            "Tuesday",
+            "Friday",
+            "Thursday"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-2-bahasa-inggris-03",
+          "prompt": "Your mother's mother is your ...",
+          "options": [
+            "Grandmother",
+            "Aunt",
+            "Sister",
+            "Cousin"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-2-bahasa-inggris-04",
+          "prompt": "She ___ a book every night.",
+          "options": [
+            "read",
+            "reading",
+            "reads",
+            "readed"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-2-bahasa-inggris-05",
+          "prompt": "We use our ___ to hear.",
+          "options": [
+            "eyes",
+            "ears",
+            "nose",
+            "mouth"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-2-bahasa-inggris-06",
+          "prompt": "Which month comes after March?",
+          "options": [
+            "May",
+            "February",
+            "June",
+            "April"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "fase-2-bahasa-inggris-07",
+          "prompt": "What is the opposite of \"big\"?",
+          "options": [
+            "Tall",
+            "Long",
+            "Small",
+            "Fast"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-2-bahasa-inggris-08",
+          "prompt": "Where do students study?",
+          "options": [
+            "At school",
+            "At the hospital",
+            "At the market",
+            "At the airport"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-2-bahasa-inggris-09",
+          "prompt": "The ball is under the chair. Where is the ball?",
+          "options": [
+            "On the chair",
+            "In front of the chair",
+            "Behind the chair",
+            "Under the chair"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "fase-2-bahasa-inggris-10",
+          "prompt": "How do you write \"fifteen\" in numbers?",
+          "options": [
+            "50",
+            "15",
+            "14",
+            "51"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "fase-2-matematika",
+      "phase": 2,
+      "subject": "Matematika",
+      "title": "Matematika",
+      "questions": [
+        {
+          "id": "fase-2-matematika-01",
+          "prompt": "Angka 5 pada bilangan 352 menempati nilai tempat ....",
+          "options": [
+            "Satuan",
+            "Puluhan",
+            "Ratusan",
+            "Ribuan"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-2-matematika-02",
+          "prompt": "Bilangan 246 dibaca ....",
+          "options": [
+            "Dua ratus empat puluh enam",
+            "Dua ratus enam puluh empat",
+            "Empat ratus dua puluh enam",
+            "Dua puluh empat enam"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-2-matematika-03",
+          "prompt": "Hasil dari 3 × 4 adalah ....",
+          "options": [
+            "7",
+            "10",
+            "12",
+            "15"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-2-matematika-04",
+          "prompt": "Hasil dari 5 × 2 adalah ....",
+          "options": [
+            "7",
+            "8",
+            "10",
+            "12"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-2-matematika-05",
+          "prompt": "Hasil dari 15 ÷ 3 adalah ....",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-2-matematika-06",
+          "prompt": "Hasil dari 20 ÷ 5 adalah ....",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-2-matematika-07",
+          "prompt": "Bilangan terbesar di bawah ini adalah ....",
+          "options": [
+            "125",
+            "215",
+            "152",
+            "251"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "fase-2-matematika-08",
+          "prompt": "Hasil dari 4 × 5 adalah ....",
+          "options": [
+            "15",
+            "20",
+            "25",
+            "30"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-2-matematika-09",
+          "prompt": "Hasil dari 12 ÷ 4 adalah ....",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-2-matematika-10",
+          "prompt": "Nilai tempat angka 7 pada bilangan 475 adalah ....",
+          "options": [
+            "Satuan",
+            "Puluhan",
+            "Ratusan",
+            "Ribuan"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "fase-2-ipas",
+      "phase": 2,
+      "subject": "IPAS",
+      "title": "IPAS",
+      "questions": [
+        {
+          "id": "fase-2-ipas-01",
+          "prompt": "Es batu yang dibiarkan di tempat terbuka akan ....",
+          "options": [
+            "Membeku",
+            "Mencair",
+            "Menguap",
+            "Membeku menjadi batu"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-2-ipas-02",
+          "prompt": "Air yang dipanaskan lama-kelamaan akan ....",
+          "options": [
+            "Membeku",
+            "Mengembun",
+            "Menguap",
+            "Menjadi es"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-2-ipas-03",
+          "prompt": "Perubahan air menjadi es disebut ....",
+          "options": [
+            "Mencair",
+            "Membeku",
+            "Menguap",
+            "Mengembun"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-2-ipas-04",
+          "prompt": "Contoh sumber energi panas adalah ....",
+          "options": [
+            "Matahari",
+            "Batu",
+            "Kertas",
+            "Pasir"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-2-ipas-05",
+          "prompt": "Alat yang menggunakan energi listrik adalah ....",
+          "options": [
+            "Sapu",
+            "Cangkul",
+            "Televisi",
+            "Penggaris"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-2-ipas-06",
+          "prompt": "Energi yang digunakan manusia untuk beraktivitas berasal dari ....",
+          "options": [
+            "Makanan",
+            "Batu",
+            "Plastik",
+            "Pasir"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-2-ipas-07",
+          "prompt": "Orang yang pekerjaannya menanam padi disebut ....",
+          "options": [
+            "Nelayan",
+            "Petani",
+            "Dokter",
+            "Guru"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-2-ipas-08",
+          "prompt": "Orang yang menangkap ikan di laut disebut ....",
+          "options": [
+            "Petani",
+            "Pedagang",
+            "Nelayan",
+            "Polisi"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-2-ipas-09",
+          "prompt": "Kegiatan membeli barang disebut ....",
+          "options": [
+            "Produksi",
+            "Konsumsi",
+            "Distribusi",
+            "Menabung"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-2-ipas-10",
+          "prompt": "Orang yang menjual barang di pasar disebut ....",
+          "options": [
+            "Pedagang",
+            "Petani",
+            "Nelayan",
+            "Dokter"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "fase-3-bahasa-inggris",
+      "phase": 3,
+      "subject": "Bahasa Inggris",
+      "title": "Bahasa Inggris",
+      "questions": [
+        {
+          "id": "fase-3-bahasa-inggris-01",
+          "prompt": "Yesterday, I ___ to the market.",
+          "options": [
+            "go",
+            "goes",
+            "went",
+            "going"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-3-bahasa-inggris-02",
+          "prompt": "A person who treats sick people is a ...",
+          "options": [
+            "doctor",
+            "teacher",
+            "farmer",
+            "driver"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-3-bahasa-inggris-03",
+          "prompt": "Read the text: \"Dina wakes up at 5 a.m. She takes a bath and has breakfast. Then she goes to school by bike.\" How does Dina go to school?",
+          "options": [
+            "By bus",
+            "On foot",
+            "By car",
+            "By bike"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "fase-3-bahasa-inggris-04",
+          "prompt": "Based on the text about Dina, what does she do after taking a bath?",
+          "options": [
+            "She goes to school",
+            "She has breakfast",
+            "She sleeps",
+            "She watches TV"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-3-bahasa-inggris-05",
+          "prompt": "What is the plural form of \"child\"?",
+          "options": [
+            "childs",
+            "childrens",
+            "childes",
+            "children"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "fase-3-bahasa-inggris-06",
+          "prompt": "She is ___ a letter now.",
+          "options": [
+            "writing",
+            "writes",
+            "wrote",
+            "write"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-3-bahasa-inggris-07",
+          "prompt": "An elephant is ___ than a cat.",
+          "options": [
+            "big",
+            "biggest",
+            "bigger",
+            "more big"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-3-bahasa-inggris-08",
+          "prompt": "My birthday is ___ July.",
+          "options": [
+            "on",
+            "in",
+            "at",
+            "of"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-3-bahasa-inggris-09",
+          "prompt": "___ do you go to school? — At 7 o'clock.",
+          "options": [
+            "When",
+            "Where",
+            "Who",
+            "Why"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-3-bahasa-inggris-10",
+          "prompt": "What is the opposite of \"difficult\"?",
+          "options": [
+            "Hard",
+            "Heavy",
+            "Small",
+            "Easy"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "fase-3-matematika",
+      "phase": 3,
+      "subject": "Matematika",
+      "title": "Matematika",
+      "questions": [
+        {
+          "id": "fase-3-matematika-01",
+          "prompt": "Pecahan setengah ditulis ....",
+          "options": [
+            "1/2",
+            "1/3",
+            "1/4",
+            "2/3"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-3-matematika-02",
+          "prompt": "Hasil dari 2/5 + 1/5 adalah ....",
+          "options": [
+            "1/5",
+            "2/5",
+            "3/5",
+            "4/5"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-3-matematika-03",
+          "prompt": "Hasil dari 5/6 − 2/6 adalah ....",
+          "options": [
+            "2/6",
+            "3/6",
+            "4/6",
+            "5/6"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-3-matematika-04",
+          "prompt": "Hasil dari 7 × 8 adalah ....",
+          "options": [
+            "48",
+            "54",
+            "56",
+            "64"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-3-matematika-05",
+          "prompt": "Hasil dari 9 × 6 adalah ....",
+          "options": [
+            "45",
+            "54",
+            "63",
+            "72"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-3-matematika-06",
+          "prompt": "Hasil dari 72 ÷ 8 adalah ....",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-3-matematika-07",
+          "prompt": "Hasil dari 90 ÷ 10 adalah ....",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-3-matematika-08",
+          "prompt": "Bentuk desimal dari pecahan 1/2 adalah ....",
+          "options": [
+            "0,2",
+            "0,5",
+            "1,2",
+            "1,5"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-3-matematika-09",
+          "prompt": "Bilangan desimal 0,75 dibaca ....",
+          "options": [
+            "Nol koma tujuh lima",
+            "Nol koma lima tujuh",
+            "Tujuh koma lima",
+            "Nol koma tujuh"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-3-matematika-10",
+          "prompt": "Hasil dari 0,5 + 0,3 adalah ....",
+          "options": [
+            "0,6",
+            "0,7",
+            "0,8",
+            "0,9"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "fase-3-ipas",
+      "phase": 3,
+      "subject": "IPAS",
+      "title": "IPAS",
+      "questions": [
+        {
+          "id": "fase-3-ipas-01",
+          "prompt": "Hubungan antara makhluk hidup dan lingkungannya disebut ....",
+          "options": [
+            "Ekosistem",
+            "Populasi",
+            "Cuaca",
+            "Iklim"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-3-ipas-02",
+          "prompt": "Contoh hewan pemakan tumbuhan adalah ....",
+          "options": [
+            "Harimau",
+            "Singa",
+            "Kambing",
+            "Elang"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-3-ipas-03",
+          "prompt": "Dalam rantai makanan, tumbuhan berperan sebagai ....",
+          "options": [
+            "Konsumen",
+            "Produsen",
+            "Pengurai",
+            "Pemangsa"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-3-ipas-04",
+          "prompt": "Hewan pemakan daging disebut ....",
+          "options": [
+            "Herbivora",
+            "Omnivora",
+            "Karnivora",
+            "Produsen"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-3-ipas-05",
+          "prompt": "Proses penguapan air karena panas matahari disebut ....",
+          "options": [
+            "Kondensasi",
+            "Evaporasi",
+            "Presipitasi",
+            "Infiltrasi"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-3-ipas-06",
+          "prompt": "Proses perubahan uap air menjadi titik-titik air disebut ....",
+          "options": [
+            "Evaporasi",
+            "Infiltrasi",
+            "Kondensasi",
+            "Presipitasi"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-3-ipas-07",
+          "prompt": "Turunnya air dari awan ke bumi disebut ....",
+          "options": [
+            "Presipitasi",
+            "Evaporasi",
+            "Kondensasi",
+            "Transpirasi"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "fase-3-ipas-08",
+          "prompt": "Pusat tata surya adalah ....",
+          "options": [
+            "Bumi",
+            "Bulan",
+            "Matahari",
+            "Mars"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "fase-3-ipas-09",
+          "prompt": "Planet tempat manusia tinggal adalah ....",
+          "options": [
+            "Venus",
+            "Bumi",
+            "Jupiter",
+            "Saturnus"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "fase-3-ipas-10",
+          "prompt": "Satelit alami Bumi adalah ....",
+          "options": [
+            "Matahari",
+            "Mars",
+            "Bulan",
+            "Venus"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    }
+  ]
+}

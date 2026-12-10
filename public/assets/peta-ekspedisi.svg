@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="120" y1="34" x2="842" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BCEEFF"/>
+      <stop offset="1" stop-color="#E4FAFF"/>
+    </linearGradient>
+    <linearGradient id="land" x1="193" y1="205" x2="783" y2="562" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9E99C"/>
+      <stop offset="1" stop-color="#73CF9D"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="103" y1="260" x2="456" y2="486" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#93D98A"/>
+      <stop offset="1" stop-color="#58B98B"/>
+    </linearGradient>
+    <linearGradient id="mountain" x1="627" y1="186" x2="830" y2="415" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B5D9E7"/>
+      <stop offset="1" stop-color="#759DBA"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="14" y="14" width="932" height="612" rx="38" fill="url(#sky)" stroke="#24415A" stroke-width="8"/>
+
+  <g fill="#FFF" stroke="#24415A" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+    <path d="M92 100c0-15 12-27 27-27 4-20 21-34 42-34 23 0 41 18 42 41 14 2 25 14 25 28 0 16-13 29-29 29h-78c-16 0-29-13-29-29v-8Z"/>
+    <path d="M671 94c0-12 10-22 22-22 4-16 18-28 35-28 19 0 33 14 35 33 12 2 21 12 21 24 0 13-11 24-24 24h-65c-13 0-24-11-24-24v-7Z"/>
+  </g>
+  <path d="M285 91c15-11 30-11 45 0m-24-7v30m429 32c13-9 25-9 38 0m-20-6v25" stroke="#54A8C2" stroke-width="6" stroke-linecap="round"/>
+
+  <path d="M73 379c15-68 72-117 144-125 41-72 124-96 198-67 73-64 176-59 244-1 75-24 160 14 188 85 61 24 96 87 85 151-11 66-71 111-138 108-49 61-132 83-204 51-60 42-142 40-200-6-69 27-148 6-192-53-77 8-144-39-156-110-4-22 6-45 31-33Z" fill="url(#land)" stroke="#24415A" stroke-width="8" stroke-linejoin="round"/>
+
+  <path d="M104 434c23-63 81-101 149-97 39-55 102-77 165-56 39-34 94-45 144-29 41-20 98-18 134 8 68-6 129 40 136 101 7 62-34 118-94 131-39 49-104 65-162 42-45 30-107 30-151-2-58 18-118-1-150-47-57 3-109-27-124-76-3-10 2-23 13-32Z" fill="url(#hill)" opacity=".8"/>
+
+  <path d="M123 281c36-24 78-31 117-20m431-58c40-10 82-2 112 22M195 526c46 22 101 23 147 1m402-7c31 7 63 3 91-11" stroke="#D8F3B1" stroke-width="11" stroke-linecap="round"/>
+
+  <path d="M197 398c101-33 155-109 263-97 99 11 112 112 206 103 58-5 72-54 106-77" stroke="#FFF5D8" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M197 398c101-33 155-109 263-97 99 11 112 112 206 103 58-5 72-54 106-77" stroke="#E8B96A" stroke-width="5" stroke-dasharray="2 19" stroke-linecap="round"/>
+
+  <g stroke="#24415A" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+    <path d="m140 333 26-61 25 61h-51Z" fill="#6CBF78"/>
+    <path d="m128 333 38-42 38 42h-76Z" fill="#57A86B"/>
+    <path d="M158 333v28m21-28v28" stroke-width="8"/>
+    <path d="M230 328v-47c0-16 13-29 29-29h29c16 0 29 13 29 29v47H230Z" fill="#FFF3C7"/>
+    <path d="M222 281h103m-79 0v-30h29v30" fill="#F4B942"/>
+    <path d="M244 300h16m16 0h16m-48 18h16m16 0h16" stroke-width="6"/>
+  </g>
+
+  <g stroke="#24415A" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+    <path d="M414 269v-69l49-40 49 40v69H414Z" fill="#FFE19A"/>
+    <path d="M400 204 463 151l64 53" fill="#F47B56"/>
+    <path d="M449 269v-39c0-9 7-16 16-16s16 7 16 16v39" fill="#8CCCE4"/>
+    <path d="M429 211h13m40 0h13" stroke-width="6"/>
+    <path d="M525 282v-54c0-13 10-23 23-23h22c13 0 23 10 23 23v54h-68Z" fill="#E8F7FF"/>
+    <path d="M518 228h82m-52 0v-25h23v25" fill="#58B98B"/>
+    <path d="M542 249h12m18 0h12m-42 17h12m18 0h12" stroke-width="6"/>
+    <path d="M394 280h197" stroke="#24415A" stroke-width="8"/>
+  </g>
+
+  <g stroke="#24415A" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+    <path d="m669 322 72-119 73 119H669Z" fill="url(#mountain)"/>
+    <path d="m717 243 24-40 24 40-15-6-9 13-10-13-14 6Z" fill="#F7FEFF"/>
+    <path d="m719 322 51-84 51 84h-102Z" fill="#A8D4E1"/>
+    <path d="m753 267 17-29 18 29-12-5-7 10-7-10-9 5Z" fill="#F7FEFF"/>
+    <path d="M771 322v-38c0-13 10-23 23-23s23 10 23 23v38" fill="#F5D17A"/>
+    <path d="M780 286h28m-28 11h28m-28 11h28" stroke-width="5"/>
+  </g>
+
+  <g stroke="#24415A" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+    <path d="M368 443c1-21 17-37 38-37s37 16 38 37" fill="#F2B38B"/>
+    <path d="M357 445h99v42h-99z" fill="#35C7A5"/>
+    <path d="m373 445 33 24 34-24" fill="#DDF8E9"/>
+    <circle cx="392" cy="434" r="3" fill="#24415A" stroke="none"/>
+    <circle cx="419" cy="434" r="3" fill="#24415A" stroke="none"/>
+  </g>
+
+  <g stroke="#24415A" stroke-width="7">
+    <circle cx="197" cy="398" r="33" fill="#FFF"/>
+    <circle cx="197" cy="398" r="24" fill="#F4B942"/>
+    <circle cx="463" cy="301" r="33" fill="#FFF"/>
+    <circle cx="463" cy="301" r="24" fill="#F4B942"/>
+    <circle cx="772" cy="327" r="33" fill="#FFF"/>
+    <circle cx="772" cy="327" r="24" fill="#F4B942"/>
+  </g>
+  <g fill="#24415A" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle">
+    <text x="197" y="407">1</text>
+    <text x="463" y="310">2</text>
+    <text x="772" y="336">3</text>
+  </g>
+
+  <g fill="#F4B942">
+    <path d="m342 139 5 11 12 2-9 8 2 12-10-6-11 6 3-12-9-8 12-2 5-11Z"/>
+    <path d="m845 151 4 9 10 2-7 7 2 10-9-5-9 5 2-10-7-7 10-2 4-9Z"/>
+  </g>
+  <path d="M84 536c13-16 29-18 42-7-2 17-16 27-36 24 12-2 20-9 23-18-9 6-18 6-29 1Z" fill="#58B98B"/>
+  <path d="M846 491c12-14 27-15 38-4-3 16-16 24-34 19 11 0 18-6 22-14-9 4-17 3-26-1Z" fill="#58B98B"/>
+</svg>
